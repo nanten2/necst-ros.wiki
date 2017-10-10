@@ -1,5 +1,5 @@
 # 🏆 Goal
-[v 0.0.0](https://github.com/nanten2/necst/releases/tag/v0.0.0) のバグを取り除き、 ROS を実行できるようにする。
+[v0.0.0](https://github.com/nanten2/necst/releases/tag/v0.0.0) のバグを取り除き、 ROS を実行できるようにする。
 
 # 🐌  Progress
 - [x] 問題の洗い出し
