@@ -5,7 +5,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 インストールするものは以下の通り
 - Ubuntu 16.04 LTS
 - anaconda3-4.4.0 (python 3.6.1)
-- ROS
+- ROS (kinetic)
 
 # 手順
 ## 1. インストールメディアの取得
