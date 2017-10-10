@@ -1,6 +1,6 @@
 開発中のメモなどを共有します。
 ## メモ
-- [NECST サーバーセットアップ手順](https://github.com/nanten2/necst/wiki/Manual-on-Setup-NECST-Server)
+- [NECST サーバーセットアップ手順](https://github.com/nanten2/necst/wiki/Manual-on-Setup-of-NECST-Server)
 
 ## 開発管理
 - version 0
