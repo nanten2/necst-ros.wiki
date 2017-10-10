@@ -36,7 +36,7 @@
 - rospkg がインストールされていない？
 
 ### 対応状況
-...
+- [#4](https://github.com/nanten2/necst/issues/4)
 
 ## ros/ROS_dome.py
 ### 実行結果
