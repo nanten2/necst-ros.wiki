@@ -4,6 +4,13 @@
 # 🐌  Progress
 - [x] 問題の洗い出し
 - [ ] 対策、確認
+  - [x] rospkg 問題
+  - [ ] ROS_abs.py インデント問題
+  - [ ] portio モジュール問題
+  - [ ] ROS_flame.py 書きかけ問題
+  - [ ] ROS_M4.py インデント問題
+  - [ ] doppler_nanten モジュール問題
+  - [ ] ros_start モジュール問題
 
 # 🔥 Problems
 ## ModuleNotFoundError: No module named 'rospkg'
@@ -123,6 +130,21 @@
 
 ### 原因
 - doppler_nanten モジュールがない
+
+### 対応状況
+...
+
+
+## ros_start 無い問題
+### 実行結果
+    amigos@necst1:~/necst/ros$ python ROS_weather.py 
+    Traceback (most recent call last):
+      File "ROS_weather.py", line 4, in <module>
+        from ros_start.msg import Status_weather_msg
+    ModuleNotFoundError: No module named 'ros_start'
+
+### 原因
+- ros_start モジュールがない
 
 ### 対応状況
 ...
