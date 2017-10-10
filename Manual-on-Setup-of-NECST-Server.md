@@ -135,7 +135,9 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - 起動
   - `rosdep update`
   - `roscore`
-
+- 必要となる python モジュールのインストール
+  - `pip install rospkg`
+  - `pip install catkin_pkg`
 
 ## 6. NECST のインストール
 (amigos で実行)
