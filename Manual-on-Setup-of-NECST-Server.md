@@ -149,3 +149,9 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
   - 端末1 :  `roscore`
   - 端末2 :  `python ~/necst/test/****.py`
 
+
+## その他
+- .netrc
+  - machine github.com
+  - login USERNAME
+  - password PASSWORD
