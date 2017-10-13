@@ -169,11 +169,21 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
   - `mkdir ~/git`
   - `cd ~/git`
   - `git clone https://github.com/nanten2/necst.git`
+- 以降は、setup スクリプトを順番に実行して行きます
   - `cd ~/git/necst/setup_scripts`
+- リポジトリの設定、アップデートの適用
   - `bash 01_add_jp-rep_and_upgrade.sh`
+  - update/upgrade されたことを確認します
+    - `sudo apt-get update`
+      - 出てくる URL が ftp.jaist.ac.jp となっていることを確認します
+    - `sudo apt-get upgrade`
+      - 更新済みなので、すぐに終わるはずです
+- SSH サーバーとテキストエディタのインストール
   - `bash 02_install_ssh_and_editor.sh`
+  - SSH サーバーが起動したことを確認します
+    - `ssh localhost`
 - IP アドレスを設定し、リモートでログインする
-  - 設定の確認 : `ip a`  - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
+  - 設定の確認 : `ip a`  -- [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
     - 上記の例の場合、インターフェース名は enp0s31f6 です
   - [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) を参考に、IPアドレスなどを設定する
     - /etc/network/interfaces を編集します (例: `sudo emacs /etc/network/interfaces`)
