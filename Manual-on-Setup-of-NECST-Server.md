@@ -174,17 +174,14 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - リポジトリの設定、アップデートの適用
   - `bash 01_add_jp-rep_and_upgrade.sh`
   - update/upgrade されたことを確認します
-    - `sudo apt-get update`
-      - 出てくる URL が ftp.jaist.ac.jp となっていることを確認します
-    - `sudo apt-get upgrade`
-      - 更新済みなので、すぐに終わるはずです
+    - `sudo apt-get update`  (出てくる URL が ftp.jaist.ac.jp となっていることを確認します)
+    - `sudo apt-get upgrade`  (更新済みなので、すぐに終わるはずです)
 - SSH サーバーとテキストエディタのインストール
   - `bash 02_install_ssh_and_editor.sh`
-  - SSH サーバーが起動したことを確認します
-    - `ssh localhost`
+  - SSH サーバーが起動したことを確認します :: `ssh localhost`
 - IP アドレスを設定し、リモートでログインする
   - 設定の確認 :: `ip a`
-    - >> [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
+    - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
  (インターフェース名 : enp0s31f6)
   - IP アドレスなどを設定
     - /etc/network/interfaces を編集します :: `sudo emacs /etc/network/interfaces`
