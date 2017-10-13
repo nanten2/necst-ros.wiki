@@ -195,4 +195,8 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
   - `bash 03_set_timezone_utc_and_install_ntp.sh`
     - UTC に設定されているか確認 :: `timedatectl`
     - NTP サーバーへの接続状況を確認 :: `ntpq -p`
-- ...
+- python 関連パッケージのインストール
+  - `bash 04_install_python.py`
+- ROS のインストール
+  - `bash 05_install_ros.py`
+
