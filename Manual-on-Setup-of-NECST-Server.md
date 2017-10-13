@@ -166,7 +166,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 ## 3. 環境のセットアップ
 ログインします (necst / パスワード)
 
-### IP アドレスの設定
+### 3.0.1 IP アドレスの設定
 - 設定の確認 :: `ip a`
   - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
  (インターフェース名 : enp0s31f6)
@@ -177,7 +177,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - 計算機を再起動し、設定を反映
   - `sudo reboot`
 
-### setup スクリプトを取得します
+### 3.0.2 setup スクリプトを取得します
 - `mkdir ~/git`
 - `cd ~/git`
 - `git clone https://github.com/nanten2/necst.git`
@@ -185,25 +185,28 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 以降は、setup スクリプトを順番に実行して行きます
 - `cd ~/git/necst/setup_scripts`
 
-### リポジトリの設定、アップデートの適用
+### 3.1 リポジトリの設定、アップデートの適用
 `bash 01_add_jp-rep_and_upgrade.sh`
 - update/upgrade されたことを確認します
   - `sudo apt-get update`  (出てくる URL が ftp.jaist.ac.jp となっていることを確認します)
   - `sudo apt-get upgrade`  (更新済みなので、すぐに終わるはずです)
 
-### SSH サーバーとテキストエディタのインストール
+### 3.2 SSH サーバーとテキストエディタのインストール
 `bash 02_install_ssh_and_editor.sh`
 - SSH サーバーが起動したことを確認します :: `ssh localhost`
 - 以降、SSH ログイン可能です
 
-### 時計の設定
+### 3.3 時計の設定
 `bash 03_set_timezone_utc_and_install_ntp.sh`
 - UTC に設定されているか確認 :: `timedatectl`
 - NTP サーバーへの接続状況を確認 :: `ntpq -p`
 
-### python 関連パッケージのインストール
+### 3.4 python 関連パッケージのインストール
 `bash 04_install_python.py`
 
-### ROS のインストール
+### 3.5 ROS のインストール
+`bash 05_install_ros.py`
+
+### 3.6 ROS のインストール
 `bash 05_install_ros.py`
 
