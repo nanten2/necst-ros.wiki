@@ -183,10 +183,11 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
   - SSH サーバーが起動したことを確認します
     - `ssh localhost`
 - IP アドレスを設定し、リモートでログインする
-  - 設定の確認 : `ip a`  -- [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
-    - 上記の例の場合、インターフェース名は enp0s31f6 です
-  - [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) を参考に、IPアドレスなどを設定する
-    - /etc/network/interfaces を編集します (例: `sudo emacs /etc/network/interfaces`)
+  - 設定の確認 : `ip a`  >> [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
+ (この場合、インターフェース名は enp0s31f6 でした)
+  - IP アドレスなどを設定
+    - /etc/network/interfaces を編集します :: `sudo emacs /etc/network/interfaces`
+    - 参考: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
     - 注意: インターフェース名は、`ip a` で調べたものと一致させます
   - 計算機を再起動し、設定を反映
     - `sudo reboot`
