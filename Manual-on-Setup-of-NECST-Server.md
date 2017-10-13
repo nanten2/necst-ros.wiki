@@ -189,4 +189,10 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
     - 注意: インターフェース名は、`ip a` で調べたものと一致させます
   - 計算機を再起動し、設定を反映
     - `sudo reboot`
-
+- 以降、自分の計算機から SSH ログインで作業します
+  - `ssh necst@192.168.100.xxx`
+- 時計の設定
+  - `bash 03_set_timezone_utc_and_install_ntp.sh`
+  - UTC に設定されているか確認 :: `timedatectl`
+  - NTP サーバーへの接続状況を確認 :: `ntpq -p`
+- 
