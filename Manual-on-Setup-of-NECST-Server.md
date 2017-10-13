@@ -166,18 +166,8 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 ## 3. 環境のセットアップ
 ログインします (necst / パスワード)
 
-### 3.0.1 IP アドレスの設定
-- 設定の確認 :: `ip a`
-  - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
- (インターフェース名 : enp0s31f6)
-- IP アドレスなどを設定
-  - /etc/network/interfaces を編集します :: `sudo emacs /etc/network/interfaces`
-  - 参考: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
-  - 注意: インターフェース名は、`ip a` で調べたものと一致させます
-- 計算機を再起動し、設定を反映
-  - `sudo reboot`
 
-### 3.0.2 setup スクリプトを取得します
+### 3.0 setup スクリプトを取得します
 - `mkdir ~/git`
 - `cd ~/git`
 - `git clone https://github.com/nanten2/necst.git`
@@ -210,3 +200,21 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 ### 3.6 GUI のインストール
 `bash 05_install_gui.py`
 - 途中で VNC のログインパスワードを設定するように言われるので、パスワードを入力
+
+### 3.7 その他の設定
+
+### 3.7.1 IP アドレスの設定
+- 設定の確認 :: `ip a`
+  - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
+ (インターフェース名 : enp0s31f6)
+- IP アドレスなどを設定
+  - /etc/network/interfaces を編集します :: `sudo emacs /etc/network/interfaces`
+  - 参考: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
+  - 注意: インターフェース名は、`ip a` で調べたものと一致させます
+- 計算機を再起動し、設定を反映
+  - `sudo reboot`
+
+### 3.7.2 ユーザーの追加
+amigos ユーザーを作ります
+- `sudo adduser amigos`
+  - パスワードを入力して設定
