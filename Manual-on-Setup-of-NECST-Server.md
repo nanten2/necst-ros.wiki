@@ -207,6 +207,6 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 ### 3.5 ROS のインストール
 `bash 05_install_ros.py`
 
-### 3.6 ROS のインストール
-`bash 05_install_ros.py`
-
+### 3.6 GUI のインストール
+`bash 05_install_gui.py`
+- 途中で VNC のログインパスワードを設定するように言われるので、パスワードを入力
