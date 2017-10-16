@@ -242,3 +242,19 @@ amigos でログインします
 `bash 13_setup_necst.py`
 
 
+## 5. 開発者のためのセットアップ
+
+### 5.1 git の設定
+git にユーザー情報を登録します
+- `git config --global user.email "xxx@a.phys.nagoya-u.ac.jp"`
+- `git config --global user.name "Name"
+
+ユーザー名とパスワードを登録しておくと便利です
+- Github にログインし、Setting ページから、Developer settings / Personal access tokens へ進み、Generate new token を押してtokenを発行する
+- ~/.netrc というファイルを作って、次のように編集
+  - `machine github.com`
+  - `login {githubのusername}`
+  - `password {生成した token}`
+
+
+
