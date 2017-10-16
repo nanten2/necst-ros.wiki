@@ -233,7 +233,12 @@ amigos でログインします
 `bash 11_setup_account.py`
 - VNC のログインパスワードを設定するように言われるので、パスワードを入力
 
-### 4.2.python / anaconda をインストール
+
+### 4.2 python / anaconda をインストール
 `bash 12_install_anaconda.py`
+
+
+### 4.3 NECST をセットアップ
+`bash 13_setup_necst.py`
 
 
